@@ -6,7 +6,8 @@ REQUIRED_COLUMNS = ["date", "region", "category", "sales", "quantity"]  # 꼭 �
 ALL_CATEGORIES = "전체"  # 카테고리 드롭다운에서 '모두 보기'를 뜻하는 값
 
 st.set_page_config(page_title="매출 대시보드", layout="wide")  # 브라우저 탭 제목, 넓은 화면
-st.title("매출 대시보드")  # 맨 위 제목
+st.title("지역별 매출 대시보드")  # 맨 위 제목
+st.caption("영업 팀장이 지역·카테고리별 매출을 보고 다음 달 판촉을 집중할 지역을 정하는 화면")  # 화면 기획 한 줄
 st.caption("데이터 출처: 수업용 sales_sample.csv · 기간 2026-01-01 ~ 2026-10-30 · 단위: 원")
 
 
